@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starry Club ✦ Club Recreativo & Cultural Juvenil</title>
+  <meta name="description" content="Starry Club: Donde las estrellas encuentran su lugar. Club recreativo y cultural juvenil con talleres creativos, eventos, bebidas sencillas y membresía digital.">
+
+  <!-- Google Fonts: Great Vibes (Lettering), Syne (Chunky Editorial), Plus Jakarta Sans (UI & Body), Space Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="starry-night-theme">
+
+  <!-- =========================================================================
+       ESPACIO PERSONALIZABLE: FONDO DE GALAXIA Y CIELO ESTRELLADO
+       Por defecto carga 'assets/galaxy-bg.jpg' integrada con el cielo de estrellas.
+       Podés cambiar la ruta en styles.css (--galaxy-bg-custom) o reemplazar el archivo.
+       ========================================================================= -->
+  <div class="galaxy-universe-bg" id="galaxyUniverseBg" aria-hidden="true">
+    <div class="galaxy-image-layer"></div>
+    <div class="nebula-overlay-tint"></div>
+    <div class="stars-animated-field field-1"></div>
+    <div class="stars-animated-field field-2"></div>
+    <div class="paper-grid-texture"></div>
+  </div>
+
+  <!-- Barra Superior de Anuncios -->
+  <aside class="top-announcement-strip" aria-label="Novedades del Club">
+    <div class="announcement-scroll">
+      <span>✦ BIENVENIDOS A STARRY CLUB // DONDE LAS ESTRELLAS ENCUENTRAN SU LUGAR ✦</span>
+      <span>✦ TALLERES DE ARTE, MÚSICA, TEATRO & CINE CON BEBIDAS SENCILLAS INCLUIDAS ✦</span>
+      <span>✦ AGUA SABORIZADA, JUGO Y CAFÉ DE MÁQUINA EN TODAS LAS SESIONES ✦</span>
+      <span>✦ SÁBADOS: FERIA DE EMPRENDEDORES 16:00 HS + EVENTOS TEMÁTICOS 20:00 HS ✦</span>
+      <span>✦ TRAMITÁ TU STARRY PASS ONLINE CON MERCADO PAGO O TARJETA ✦</span>
+      <span>✦ BIENVENIDOS A STARRY CLUB // DONDE LAS ESTRELLAS ENCUENTRAN SU LUGAR ✦</span>
+    </div>
+  </aside>
+
+  <!-- Navbar Principal con Logo Personalizable -->
+  <header class="site-header" id="navbar">
+    <div class="nav-container">
+      
+      <!-- =====================================================================
+           ESPACIO PERSONALIZABLE PARA TU LOGO DE "STARRY CLUB"
+           Cargado por defecto desde 'assets/starry-logo.svg'.
+           Podés reemplazar el archivo en 'assets/' por tu propio logo PNG/SVG.
+           ===================================================================== -->
+      <a href="#inicio" class="brand-logo-custom-holder" id="brandLogoContainer" aria-label="Starry Club - Inicio">
+        <img src="assets/logo-canva-real.jpg" alt="Starry Club - Club de recreación juvenil" class="brand-logo-file" id="mainBrandLogo">
+        <span class="sr-only">Starry Club - Club de recreación juvenil</span>
+      </a>
+
+      <!-- Menú de Navegación con Scroll Suave -->
+      <nav class="nav-links-menu" id="navLinksMenu" aria-label="Navegación del sitio">
+        <a href="#inicio" class="nav-pill-link">Inicio</a>
+        <a href="#nosotros" class="nav-pill-link">Nosotros</a>
+        <a href="#horarios" class="nav-pill-link">Horarios y Talleres</a>
+        <a href="#starry-pass" class="nav-pill-link">Starry Pass</a>
+        <a href="#empleo" class="nav-pill-link">Trabajá con Nosotros</a>
+      </nav>
+
+      <!-- Botón Discreto de Acceso Admin, WhatsApp & Menú Móvil -->
+      <div class="nav-right-actions">
+        <a href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" class="btn-pill btn-whatsapp-header" title="Escribinos por WhatsApp al +5493757451302">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <button class="btn-pill btn-admin-discrete" id="btnTriggerAdmin" title="Acceso exclusivo administración" aria-haspopup="dialog">
+          <svg class="admin-lock-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Acceso Admin</span>
+        </button>
+
+        <button class="menu-toggle-btn" id="menuToggleBtn" aria-label="Abrir menú" aria-expanded="false">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO SECTION (Atmósfera Nocturna + Eslogan Oficial + Collage Asimétrico Polaroid) -->
+    <section class="hero-section" id="inicio">
+      <div class="content-wrapper hero-layout">
+        
+        <!-- Bloque de Texto Editorial -->
+        <div class="hero-editorial-col">
+          <div class="pill-sparkle-tag">
+            <span class="sparkle-star">✦</span>
+            <span class="sparkle-text">CURSOS Y TALLERES DE TARDE ✦ ESPACIO CULTURAL Y RECREATIVO</span>
+          </div>
+
+          <!-- ESLOGAN OFICIAL DE STARRY CLUB -->
+          <h1 class="hero-main-title">
+            Donde las estrellas <br>
+            <span class="lettering-glow">encuentran su lugar.</span>
+          </h1>
+
+          <p class="hero-description">
+            Un club recreativo y cultural pensado para jóvenes que buscan un espacio propio y seguro durante la tarde. <strong>Acá no somos un boliche ni un club nocturno:</strong> ofrecemos talleres de artes plásticas, música, teatro y cine para aprender, expresarte y compartir con amigos disfrutando de bebidas sencillas (agua saborizada, jugo fresco y café de máquina).
+          </p>
+
+          <div class="hero-cta-pill-row">
+            <a href="#starry-pass" class="btn-pill btn-glow-primary">
+              <span>Sacá tu Starry Pass</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#horarios" class="btn-pill btn-glow-secondary">
+              <span>Ver Horarios y Talleres</span>
+            </a>
+            <a href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" class="btn-pill btn-glow-whatsapp" title="Escribinos por WhatsApp">
+              <span>WhatsApp +5493757451302</span>
+            </a>
+          </div>
+
+          <!-- Badges de Condiciones Rápidas -->
+          <div class="hero-quick-perks">
+            <div class="perk-pill-item">
+              <span class="icon">🎨</span>
+              <div>
+                <strong>Talleres de Tarde</strong>
+                <small>Desde las 16:00 hs (No es boliche)</small>
+              </div>
+            </div>
+            <div class="perk-pill-divider">✦</div>
+            <div class="perk-pill-item">
+              <span class="icon">🥤</span>
+              <div>
+                <strong>Bebidas Sencillas</strong>
+                <small>Agua saborizada, jugo y café</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collage Asimétrico de Fotos Estilo Polaroid (Pinterest Aesthetic con tus fotos) -->
+        <div class="hero-collage-gallery" aria-label="Collage visual de la comunidad Starry Club">
+          
+          <div class="halftone-badge-stamp">
+            <span class="stamp-star">✦</span>
+            <span class="stamp-label">PINTEREST AESTHETIC ✦ YOUTH CLUB</span>
+          </div>
+
+          <!-- Polaroid 1: Foto del usuario - Digicam & Disco Balls -->
+          <article class="polaroid-frame polaroid-digicam" data-tilt>
+            <div class="washi-tape-strip tape-celeste"></div>
+            <div class="photo-view">
+              <img src="assets/digicam-real.jpg" alt="Amigas y momentos en Starry Club estilo digicam" loading="eager">
+              <span class="photo-badge-pill">Amigos & Eventos</span>
+            </div>
+            <div class="polaroid-caption">
+              <p class="caption-handwritten">Noches en el clubhouse // risas</p>
+              <span class="caption-sub">Sábados temáticos ✦ 20:00 hs</span>
+            </div>
+          </article>
+
+          <!-- Polaroid 2: Taller de Artes Plásticas (Pintura libre) -->
+          <article class="polaroid-frame polaroid-painting" data-tilt>
+            <div class="pin-badge-dot"></div>
+            <div class="photo-view">
+              <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="Jóvenes en taller de artes plásticas" loading="eager">
+              <span class="photo-badge-pill perk-green">Materiales 100% Incluidos</span>
+            </div>
+            <div class="polaroid-caption">
+              <p class="caption-handwritten">Tarde creativa & pinceles</p>
+              <span class="caption-sub">Lun & Mié 16:00 hs</span>
+            </div>
+          </article>
+
+          <!-- Polaroid 3: Foto del usuario - Y2K Party & Flash -->
+          <article class="polaroid-frame polaroid-party" data-tilt>
+            <div class="washi-tape-strip tape-angled"></div>
+            <div class="photo-view">
+              <img src="assets/vintage-friends.jpg" alt="Fiesta juvenil y momentos espontáneos" loading="eager">
+            </div>
+            <div class="polaroid-caption">
+              <p class="caption-handwritten">Flash analógico & comunidad</p>
+              <span class="caption-sub">Espacio libre de juicios</span>
+            </div>
+          </article>
+
+          <!-- Polaroid 4: Música & Ensayos Acústicos -->
+          <article class="polaroid-frame polaroid-music" data-tilt>
+            <div class="photo-view">
+              <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=80" alt="Ensayo acústico en Starry Club" loading="lazy">
+              <span class="photo-badge-pill perk-orange">Traer Instrumento Propio</span>
+            </div>
+            <div class="polaroid-caption">
+              <p class="caption-handwritten">Jam acústica & acordes</p>
+              <span class="caption-sub">Mar 16:00 hs & Vie 16:30 hs</span>
+            </div>
+          </article>
+
+          <div class="floating-sparkle sparkle-1">✦</div>
+          <div class="floating-sparkle sparkle-2">✦</div>
+          <div class="floating-sparkle sparkle-3">✦</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. SECCIÓN MANIFIESTO / SOBRE EL CLUB -->
+    <section class="editorial-section" id="nosotros">
+      <div class="content-wrapper">
+        
+        <div class="section-tag-row">
+          <span class="pill-category-mono">01 // NUESTRA ESENCIA</span>
+          <div class="category-divider-line"></div>
+        </div>
+
+        <div class="manifesto-content-grid">
+          
+          <div class="manifesto-text-block">
+            <h2 class="editorial-title-bold">
+              Un refugio de tarde para <br>
+              <span class="lettering-glow">crear, aprender & conectar.</span>
+            </h2>
+
+            <p class="lead-manifesto-p">
+              En Starry Club creemos que todos los jóvenes necesitan un lugar para desconectar del ruido cotidiano y de las pantallas. Somos un club cultural y recreativo juvenil con cursos y talleres principalmente por la tarde: <strong>no somos un boliche ni un club nocturno bailable</strong>, sino un espacio cálido, inspirador y seguro con luz suave donde podés pintar, actuar, tocar un instrumento o compartir una charla con agua saborizada, jugo o café de máquina.
+            </p>
+
+            <p class="sub-manifesto-p">
+              No exigimos experiencia previa ni títulos: valoramos la curiosidad, las ganas de experimentar y la amistad. Por la tarde disfrutamos de los talleres creativos, y al caer la noche compartimos proyecciones de cine o encuentros acústicos entre amigos.
+            </p>
+
+            <div class="manifesto-pillars-list">
+              <div class="pillar-box-item">
+                <span class="pillar-symbol">🎨</span>
+                <div class="pillar-data">
+                  <h4>Artes Plásticas & Expresión</h4>
+                  <p>Todos los materiales de plástica están listos en las mesas para que crees libremente.</p>
+                </div>
+              </div>
+
+              <div class="pillar-box-item">
+                <span class="pillar-symbol">🎸</span>
+                <div class="pillar-data">
+                  <h4>Música & Ensayos</h4>
+                  <p>Ensayos abiertos y ensambles acústicos trayendo tu propio instrumento.</p>
+                </div>
+              </div>
+
+              <div class="pillar-box-item">
+                <span class="pillar-symbol">🎭</span>
+                <div class="pillar-data">
+                  <h4>Teatro & Expresión Corporal</h4>
+                  <p>Laboratorio escénico, improvisación y dinámicas de grupo en un ambiente de confianza.</p>
+                </div>
+              </div>
+
+              <div class="pillar-box-item">
+                <span class="pillar-symbol">🥤</span>
+                <div class="pillar-data">
+                  <h4>Bebidas Sencillas & Livianas</h4>
+                  <p>Estación disponible con agua saborizada fresca, jugo frutal y café caliente de máquina.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Muro Editorial Asimétrico Zine -->
+          <div class="manifesto-aside-zine">
+            <div class="zine-card-frame">
+              <div class="zine-card-header">
+                <span>STARRY CLUBHOUSE // ARCHIVO 2026</span>
+                <span>COMUNIDAD JOVEN</span>
+              </div>
+              <div class="zine-card-media">
+                <img src="assets/digicam-collage.jpg" alt="Momentos del club" loading="lazy">
+                <span class="zine-stamp-chip">ESPACIO RECREATIVO OFICIAL</span>
+              </div>
+              <p class="zine-quote-callig">
+                “No importa cuán pequeña sea tu idea: bajo este cielo de estrellas siempre tiene un lugar para brillar.”
+              </p>
+            </div>
+
+            <div class="zine-pill-note">
+              <span class="note-bullet">✦</span>
+              <span>Abierto de Lunes a Sábados desde las 16:00 hs. Domingos recarga & descanso.</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. CUADRO DE HORARIOS, TALLERES Y BEBIDAS SENCILLAS (Interactivo con JS) -->
+    <section class="schedule-section" id="horarios">
+      <div class="content-wrapper">
+        
+        <div class="section-tag-row">
+          <span class="pill-category-mono">02 // AGENDA & CONDICIONES</span>
+          <div class="category-divider-line"></div>
+        </div>
+
+        <div class="schedule-header-flex">
+          <div>
+            <h2 class="editorial-title-bold">
+              Grilla Semanal, <span class="lettering-glow">talleres & bebidas.</span>
+            </h2>
+            <p class="section-lead-paragraph">
+              Conocé las actividades día por día. Todas las sesiones incluyen acceso a nuestra estación de bebidas sencillas (agua saborizada, jugo o café de máquina).
+            </p>
+          </div>
+
+          <!-- Badge Inteligente de Día Actual -->
+          <div class="current-day-pill-badge" id="currentDayPillBadge">
+            <span class="pulse-star-icon">✦</span>
+            <div class="day-text-wrap">
+              <span class="sub-label">HOY EN EL CLUBHOUSE</span>
+              <strong class="main-day-label" id="liveDayText">Cargando día...</strong>
+            </div>
+            <button class="btn-pill btn-xs btn-outline-celeste" id="btnScrollToToday">Ir a Hoy</button>
+          </div>
+        </div>
+
+        <!-- Tarjetas Visuales de Condiciones Claras (Arte, Música, Teatro, Bebidas) -->
+        <div class="conditions-cards-grid">
+          
+          <div class="condition-card cond-art">
+            <div class="cond-card-top">
+              <span class="cond-icon">🎨</span>
+              <h3 class="cond-heading">Taller de Artes Plásticas</h3>
+            </div>
+            <p class="cond-status-text included">
+              ✓ <strong>Materiales 100% Incluidos:</strong> Incluye todos los materiales. Disponemos de pinturas, pinceles, lienzos, arcilla y papeles sin costo adicional.
+            </p>
+          </div>
+
+          <div class="condition-card cond-music">
+            <div class="cond-card-top">
+              <span class="cond-icon">🎸</span>
+              <h3 class="cond-heading">Taller de Música & Ensayos</h3>
+            </div>
+            <p class="cond-status-text warning">
+              ⚠ <strong>Sin instrumentos incluidos:</strong> No incluye los instrumentos. Cada asistente debe traer su propio instrumento al club.
+            </p>
+          </div>
+
+          <div class="condition-card cond-theater">
+            <div class="cond-card-top">
+              <span class="cond-icon">🎭</span>
+              <h3 class="cond-heading">Taller de Teatro</h3>
+            </div>
+            <p class="cond-status-text theater-text">
+              ✦ <strong>Expresión corporal y actuación:</strong> Juegos teatrales, improvisación y dinámicas grupales para soltarse y crear en equipo.
+            </p>
+          </div>
+
+          <div class="condition-card cond-drinks">
+            <div class="cond-card-top">
+              <span class="cond-icon">🥤</span>
+              <h3 class="cond-heading">Bebidas Disponibles en Barra</h3>
+            </div>
+            <p class="cond-status-text simple-drinks">
+              ✦ <strong>Consumo sencillo y liviano:</strong> Agua saborizada, jugo y café de máquina (sin licuados ni comida elaborada).
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Pestañas de Filtro por Día (Pills) -->
+        <div class="schedule-day-filters" role="tablist" aria-label="Filtrar agenda por día">
+          <button class="filter-tab-pill active" data-day="all" role="tab" aria-selected="true">Toda la Semana</button>
+          <button class="filter-tab-pill" data-day="lunes" role="tab" aria-selected="false">Lunes</button>
+          <button class="filter-tab-pill" data-day="martes" role="tab" aria-selected="false">Martes</button>
+          <button class="filter-tab-pill" data-day="miercoles" role="tab" aria-selected="false">Miércoles</button>
+          <button class="filter-tab-pill" data-day="jueves" role="tab" aria-selected="false">Jueves</button>
+          <button class="filter-tab-pill" data-day="viernes" role="tab" aria-selected="false">Viernes</button>
+          <button class="filter-tab-pill" data-day="sabado" role="tab" aria-selected="false">Sábado</button>
+          <button class="filter-tab-pill" data-day="domingo" role="tab" aria-selected="false">Domingo</button>
+        </div>
+
+        <!-- Grilla de Tarjetas de Actividades Diarias -->
+        <div class="schedule-cards-grid" id="scheduleCardsGrid">
+
+          <!-- LUNES -->
+          <article class="day-schedule-card" data-day-name="lunes" data-day-num="1">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">LUNES</span>
+                <span class="day-theme-text">Tarde Creativa & Teatro</span>
+              </div>
+              <span class="day-status-chip open">Abierto ✦ 16:00 a 20:30</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:00 — 18:30</span>
+                  <span class="slot-drink-pill">🥤 Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Tarde creativa: Taller de artes plásticas [materiales incluidos] + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  <span class="badge-mini ok">✓ Materiales incluidos</span> 
+                  Pintura en caballete, collage y dibujo. Bebidas sencillas en la barra para refrescarse mientras creás.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de artes plásticas (Lunes 16:00)">Anotarme ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">18:30 — 20:30</span>
+                  <span class="slot-drink-pill">☕ Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Taller de teatro + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Juegos escénicos, dinámicas corporales y desinhibición grupal compartiendo bebidas en cada pausa.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de teatro (Lunes 18:30)">Anotarme ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- MARTES -->
+          <article class="day-schedule-card" data-day-name="martes" data-day-num="2">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">MARTES</span>
+                <span class="day-theme-text">Tarde Musical & Escénica</span>
+              </div>
+              <span class="day-status-chip open">Abierto ✦ 16:00 a 20:30</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:00 — 18:30</span>
+                  <span class="slot-drink-pill">🥤 Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Tarde musical: Taller de música [sin instrumentos incluidos] + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  <span class="badge-mini warn">⚠ Sin instrumentos incluidos</span> 
+                  Traé tu instrumento propio para ensamble colectivo y composición de canciones en el salón azul.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de música (Martes 16:00)">Anotarme ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">18:30 — 20:30</span>
+                  <span class="slot-drink-pill">☕ Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Taller de teatro + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Monólogos contemporáneos, modulación vocal y presencia escénica con hidratación constante.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de teatro (Martes 18:30)">Anotarme ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- MIÉRCOLES -->
+          <article class="day-schedule-card" data-day-name="miercoles" data-day-num="3">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">MIÉRCOLES</span>
+                <span class="day-theme-text">Tarde Recreativa & Noche de Cine</span>
+              </div>
+              <span class="day-status-chip open">Abierto ✦ 16:00 a 21:00</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:00 — 18:30</span>
+                  <span class="slot-drink-pill">🥤 Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Tarde recreativa: Taller de artes plásticas [materiales incluidos] + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  <span class="badge-mini ok">✓ Materiales incluidos</span> 
+                  Acuarela, experimentación gráfica e ilustración botánica provista por el club.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de artes plásticas (Miércoles 16:00)">Anotarme ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot highlight-cinema">
+                <div class="slot-time-row">
+                  <span class="slot-time">18:30 — 21:00</span>
+                  <span class="slot-drink-pill">🎬 Cine de Tarde/Noche & Bebidas</span>
+                </div>
+                <h4 class="slot-title">Cine de tarde/noche + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Proyección en pantalla grande de cine independiente y cortos animados con servicio de bebidas livianas.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Cine de tarde/noche (Miércoles 18:30)">Reservar Butaca ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- JUEVES -->
+          <article class="day-schedule-card" data-day-name="jueves" data-day-num="4">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">JUEVES</span>
+                <span class="day-theme-text">Tarde Escénica & Taller Creativo</span>
+              </div>
+              <span class="day-status-chip open">Abierto ✦ 16:30 a 20:30</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:30 — 18:30</span>
+                  <span class="slot-drink-pill">🥤 Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Tarde escénica: Taller de teatro + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Laboratorio de improvisación y dramaturgia para jóvenes que quieren explorar la actuación.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller de teatro (Jueves 16:30)">Anotarme ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">18:30 — 20:30</span>
+                  <span class="slot-drink-pill">☕ Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Taller creativo: Taller de artes [materiales incluidos] + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  <span class="badge-mini ok">✓ Materiales incluidos</span> 
+                  Diseño de fanzines, grabado en linóleo y dibujo libre con todo el material necesario en la mesa.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Taller creativo (Jueves 18:30)">Anotarme ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- VIERNES -->
+          <article class="day-schedule-card" data-day-name="viernes" data-day-num="5">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">VIERNES</span>
+                <span class="day-theme-text">Pre-Finde & Noche Acústica</span>
+              </div>
+              <span class="day-status-chip special-glow">✦ Noche Especial ✦</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:30 — 19:00</span>
+                  <span class="slot-drink-pill">🥤 Agua saborizada, jugo o café</span>
+                </div>
+                <h4 class="slot-title">Pre-finde cultural: Ensayos abiertos / Taller de música [sin instrumentos incluidos] + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  <span class="badge-mini warn">⚠ Sin instrumentos incluidos</span> 
+                  Espacio abierto para ensambles, prueba de sonido y calentamiento instrumental.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Pre-finde cultural (Viernes 16:30)">Anotarme ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot highlight-acoustic">
+                <div class="slot-time-row">
+                  <span class="slot-time">19:30 — 23:00</span>
+                  <span class="slot-drink-pill">🎸 Encuentro Acústico & Bebidas</span>
+                </div>
+                <h4 class="slot-title">Encuentro acústico: Presentación de talentos + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Micrófono abierto para solistas y bandas emergentes en formato unplugged íntimo.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Encuentro acústico (Viernes 19:30)">Entrada Libre ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SÁBADO -->
+          <article class="day-schedule-card" data-day-name="sabado" data-day-num="6">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">SÁBADO</span>
+                <span class="day-theme-text">Feria Emprendedora & Fiestas</span>
+              </div>
+              <span class="day-status-chip special-glow">✦ Día Estrella ✦</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="session-slot highlight-market">
+                <div class="slot-time-row">
+                  <span class="slot-time">16:00 — 19:00</span>
+                  <span class="slot-drink-pill">🛍 Feria & Bebidas</span>
+                </div>
+                <h4 class="slot-title">Feria de jóvenes emprendedores: Arte, emprendimientos juveniles + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Stands de arte, stickers, fanzines y moda de jóvenes talentos locales con barra de bebidas sencillas activa.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Feria de emprendedores (Sábado 16:00)">Pase Libre ✦</button>
+                </div>
+              </div>
+
+              <div class="session-slot highlight-party">
+                <div class="slot-time-row">
+                  <span class="slot-time">20:00 — 01:00</span>
+                  <span class="slot-drink-pill">🌙 Cine / Eventos Temáticos & Bebidas</span>
+                </div>
+                <h4 class="slot-title">Cine / Eventos temáticos + Agua saborizada, jugo o café de máquina</h4>
+                <p class="slot-notes">
+                  Proyecciones nocturnas, sets musicales en vinilo y encuentros temáticos para cerrar la semana entre amigos.
+                </p>
+                <div class="slot-action">
+                  <button class="btn-pill btn-xs btn-rsvp-action" data-activity="Cine / Eventos temáticos (Sábado 20:00)">Anotarme a Lista ✦</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- DOMINGO -->
+          <article class="day-schedule-card day-closed-card" data-day-name="domingo" data-day-num="0">
+            <div class="day-card-head">
+              <div>
+                <span class="day-title-text">DOMINGO</span>
+                <span class="day-theme-text">Recarga & Mantenimiento</span>
+              </div>
+              <span class="day-status-chip closed">Cerrado al Público</span>
+            </div>
+
+            <div class="day-sessions-stack">
+              <div class="closed-info-panel">
+                <div class="moon-icon">☾ ✦ ☾</div>
+                <h4 class="closed-heading">Mantenimiento (Descanso y limpieza profunda)</h4>
+                <p class="closed-desc-text">
+                  Los domingos el club permanece cerrado para realizar la limpieza profunda de caballetes, reposición de insumos de plástica y descanso de los coordinadores para reabrir el lunes a las 16:00 hs.
+                </p>
+                <div class="closed-note-pill">
+                  <span>ℹ Podés tramitar tu Starry Pass o postularte a búsquedas laborales online las 24 hs.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. APARTADO "STARRY PASS" (Generador de Membresía Digital + Pago) -->
+    <section class="pass-section" id="starry-pass">
+      <div class="content-wrapper">
+        
+        <div class="section-tag-row">
+          <span class="pill-category-mono">03 // MEMBRESÍA DIGITAL & PAGO</span>
+          <div class="category-divider-line"></div>
+        </div>
+
+        <div class="pass-split-layout">
+          
+          <!-- Columna Formulario con Pago Integrado -->
+          <div class="pass-form-container">
+            <h2 class="editorial-title-bold">
+              Sacá tu <span class="lettering-glow">Starry Pass</span> digital.
+            </h2>
+            <p class="pass-intro-text">
+              Completá tus datos para emitir tu credencial oficial del club. Tu pase te da acceso a todos los talleres semanales y a las estaciones de agua saborizada, jugo y café de máquina.
+            </p>
+
+            <!-- Card Destacada de Precio de Membresía (Sincronizada con Contabilidad Admin) -->
+            <div class="membership-price-callout">
+              <div class="price-callout-head">
+                <span class="callout-tag">CUOTA MENSUAL VIGENTE</span>
+                <span class="sync-indicator" title="Sincronizado con Contabilidad">● En Vivo</span>
+              </div>
+              <div class="price-callout-body">
+                <div class="price-val-wrap">
+                  <span class="currency-symbol">$</span>
+                  <span class="main-price-number" id="publicMembershipPriceDisplay">14.950,00</span>
+                  <span class="currency-code">ARS / Mes</span>
+                </div>
+                <p class="price-explainer">
+                  Precio estimado actualizado por administración. Incluye todos los talleres y bebidas sin costo adicional.
+                </p>
+              </div>
+            </div>
+
+            <form class="pass-interactive-form" id="starryPassForm">
+              
+              <!-- 1. Selector de Taller y Color de Credencial (Amarillo = Arte / Verde = Música / Rojo = Teatro) -->
+              <div class="form-pill-group">
+                <label class="form-label-bold">Elegí tu Taller y Color de Credencial:</label>
+                <div class="workshop-color-selector" role="radiogroup" aria-label="Seleccionar taller y color de credencial">
+                  
+                  <label class="workshop-pill-choice choice-yellow active" id="choiceArt">
+                    <input type="radio" name="passWorkshopColor" value="arte" checked>
+                    <span class="color-dot dot-yellow"></span>
+                    <div class="choice-text-col">
+                      <strong class="choice-title">Arte ✦ Amarillo</strong>
+                      <small class="choice-detail">Materiales 100% incluidos</small>
+                    </div>
+                  </label>
+
+                  <label class="workshop-pill-choice choice-green" id="choiceMusic">
+                    <input type="radio" name="passWorkshopColor" value="musica">
+                    <span class="color-dot dot-green"></span>
+                    <div class="choice-text-col">
+                      <strong class="choice-title">Música ✦ Verde</strong>
+                      <small class="choice-detail">Traer instrumento propio</small>
+                    </div>
+                  </label>
+
+                  <label class="workshop-pill-choice choice-red" id="choiceTheater">
+                    <input type="radio" name="passWorkshopColor" value="teatro">
+                    <span class="color-dot dot-red"></span>
+                    <div class="choice-text-col">
+                      <strong class="choice-title">Teatro ✦ Rojo</strong>
+                      <small class="choice-detail">Expresión corporal & actuación</small>
+                    </div>
+                  </label>
+
+                </div>
+                <small class="pill-hint">La credencial cambia de color en vivo según el taller elegido manteniendo contraste perfecto.</small>
+              </div>
+
+              <!-- Datos Personales -->
+              <div class="form-pill-group">
+                <label for="passUserName">Nombre y Apellido:</label>
+                <input type="text" id="passUserName" placeholder="Ej: Luna Martínez" required autocomplete="name">
+              </div>
+
+              <div class="form-pill-group">
+                <label for="passSocioCode">Número de Socio (Autogenerado):</label>
+                <div class="socio-code-flex">
+                  <input type="text" id="passSocioCode" readonly aria-readonly="true">
+                  <button type="button" class="btn-pill btn-xs btn-outline-celeste" id="btnRefreshSocioCode" title="Generar otro código">Nuevo Código ↻</button>
+                </div>
+                <small class="pill-hint">Código único personal intransferible formato #SC-2026-XXXX.</small>
+              </div>
+
+              <div class="form-pill-group">
+                <label for="passPhotoInput">Adjuntá tu Foto de Perfil (Solo formato PNG):</label>
+                <div class="file-upload-box">
+                  <input type="file" id="passPhotoInput" accept="image/png" required>
+                  <span class="upload-text" id="uploadFilenameDisplay">📁 Seleccionar imagen en formato PNG</span>
+                </div>
+                <span class="error-pill-notice" id="photoValidationNotice" style="display:none;"></span>
+                <small class="pill-hint">Requisito obligatorio: el archivo debe ser .PNG para la credencial.</small>
+              </div>
+
+              <div class="form-pill-group">
+                <label for="passUserEmail">Correo Electrónico:</label>
+                <input type="email" id="passUserEmail" placeholder="tu_correo@gmail.com" required autocomplete="email">
+                <small class="pill-hint">Te enviaremos tu credencial de alta resolución y el comprobante de pago.</small>
+              </div>
+
+              <!-- Selector Interactivo de Método de Pago (Mercado Pago vs Tarjeta) -->
+              <div class="payment-method-block">
+                <label class="payment-section-title">Seleccioná tu Método de Pago:</label>
+                
+                <div class="payment-method-tabs" role="radiogroup" aria-label="Método de pago">
+                  <label class="pay-method-option active" id="labelPayMP">
+                    <input type="radio" name="paymentOption" value="mercadopago" checked>
+                    <span class="mp-logo-badge">💙 Mercado Pago</span>
+                  </label>
+
+                  <label class="pay-method-option" id="labelPayCard">
+                    <input type="radio" name="paymentOption" value="tarjeta">
+                    <span class="card-logo-badge">💳 Tarjeta (Crédito / Débito)</span>
+                  </label>
+                </div>
+
+                <!-- Bloque 1: Mercado Pago con Flujo Interactivo y WhatsApp -->
+                <div class="payment-details-panel active" id="panelMercadoPago">
+                  <div class="mp-checkout-box">
+                    <div class="mp-badge-tag">PAGO DIGITAL SEGURO // MERCADO PAGO</div>
+                    <p class="mp-desc">
+                      Aboná al instante con dinero en cuenta de <strong>Mercado Pago</strong>, tarjeta de débito o hasta 12 cuotas.
+                    </p>
+                    <div class="mp-amount-display">
+                      <span>Total a abonar con Mercado Pago:</span>
+                      <strong class="sync-payment-amount" id="mpAmountDisplay">$14.950,00 ARS</strong>
+                    </div>
+
+                    <!-- Flujo Interactivo de Mercado Pago -->
+                    <div class="mp-interactive-flow" id="mpInteractiveFlow">
+                      <div class="mp-flow-status" id="mpFlowStatus">
+                        <span class="mp-status-indicator pulse-blue" id="mpStatusDot"></span>
+                        <span id="mpStatusText">Listo para procesar tu pago con Mercado Pago</span>
+                      </div>
+
+                      <div class="mp-buttons-flow-row">
+                        <button type="button" class="btn-pill btn-mp-action" id="btnSimulateMPPayment">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                          <span id="mpBtnActionText">Simular Pago con Mercado Pago</span>
+                        </button>
+
+                        <a href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" class="btn-pill btn-whatsapp-proof" id="btnSendMPProofWhatsApp">
+                          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+                          <span>Enviar Comprobante por WhatsApp</span>
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="mp-perk-note">
+                      ✓ Acreditación instantánea de tu membresía Starry Pass 2026.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bloque 2: Tarjeta de Crédito / Débito -->
+                <div class="payment-details-panel" id="panelTarjeta">
+                  <div class="card-checkout-box">
+                    <div class="form-pill-group">
+                      <label for="cardHolderName">Nombre del Titular:</label>
+                      <input type="text" id="cardHolderName" placeholder="Tal como figura en la tarjeta">
+                    </div>
+
+                    <div class="form-pill-group">
+                      <label for="cardNumber">Número de Tarjeta:</label>
+                      <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                    </div>
+
+                    <div class="card-dual-row">
+                      <div class="form-pill-group">
+                        <label for="cardExpiry">Vencimiento (MM/AA):</label>
+                        <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5">
+                      </div>
+
+                      <div class="form-pill-group">
+                        <label for="cardCvv">Código / CVV:</label>
+                        <input type="password" id="cardCvv" placeholder="123" maxlength="4">
+                      </div>
+                    </div>
+
+                    <div class="card-amount-display">
+                      <span>Total a debitar:</span>
+                      <strong class="sync-payment-amount" id="cardAmountDisplay">$14.950,00 ARS</strong>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Botón Final de Pago y Emisión -->
+              <button type="submit" class="btn-pill btn-glow-primary btn-block" id="btnPayAndSubmitPass">
+                <span id="submitButtonText">Pagar y Enviar mi Starry Pass ✦</span>
+              </button>
+
+            </form>
+          </div>
+
+          <!-- Columna Credencial Digital Aesthetic (Live Preview) -->
+          <div class="pass-credential-container">
+            <span class="live-preview-tag">CREDENCIAL EN VIVO ✦ VISTA PREVIA</span>
+
+            <div class="aesthetic-credential-card cred-theme-yellow" id="aestheticCredentialCard">
+              <div class="credential-starry-layer"></div>
+              
+              <!-- Header de la tarjeta -->
+              <div class="cred-header-row">
+                <div class="cred-brand">
+                  <span class="cred-star">✦</span>
+                  <span class="cred-name">Starry Club</span>
+                </div>
+                <span class="cred-status-pill" id="credStatusBadge">SOCIO ACTIVO</span>
+              </div>
+
+              <!-- Banner de Taller & Color Elegido (Amarillo = Arte / Verde = Música / Rojo = Teatro) -->
+              <div class="cred-workshop-banner" id="credWorkshopBanner">
+                <span class="workshop-icon" id="credWorkshopIcon">🎨</span>
+                <div class="workshop-banner-text">
+                  <strong class="workshop-name-text" id="credWorkshopName">TALLER DE ARTE // AMARILLO</strong>
+                  <span class="workshop-condition-text" id="credWorkshopCondition">Materiales 100% Incluidos</span>
+                </div>
+              </div>
+
+              <!-- Cuerpo de la credencial: Foto y Datos -->
+              <div class="cred-body-layout">
+                <div class="cred-avatar-box">
+                  <div class="avatar-holder">
+                    <img id="credAvatarImg" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Foto de perfil del socio">
+                    <span class="avatar-sparkle">✦</span>
+                  </div>
+                </div>
+
+                <div class="cred-info-stack">
+                  <span class="meta-label">NOMBRE DEL SOCIO</span>
+                  <h3 class="cred-user-name" id="credUserName">Tu Nombre Aquí</h3>
+
+                  <span class="meta-label">NÚMERO DE SOCIO</span>
+                  <div class="cred-socio-id" id="credSocioId">#SC-2026-0000</div>
+
+                  <div class="cred-dates-row">
+                    <div>
+                      <span class="meta-label">TEMPORADA</span>
+                      <strong>2026 // TALLERES DE TARDE</strong>
+                    </div>
+                    <div>
+                      <span class="meta-label">VALOR CUOTA</span>
+                      <strong class="text-celeste" id="credPriceBadge">$14.950</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Footer de la credencial: Código de barras y chip -->
+              <div class="cred-footer-strip">
+                <div class="barcode-symbols">||||| ||| ||||||| |||| || |||||| |||</div>
+                <div class="holo-security-chip" id="credHoloChip">✦ ARTE 2026</div>
+              </div>
+            </div>
+
+            <!-- Alerta visual de confirmación al enviar con botón directo de WhatsApp -->
+            <div class="pass-sent-alert" id="passSentAlert" style="display:none;" role="status">
+              <div class="alert-icon">✓</div>
+              <div class="alert-text">
+                <h4 id="receiptTitle">¡Pase y Pago Procesados con Éxito!</h4>
+                <p id="receiptDesc">Tu Starry Pass fue emitido y el pago registrado en el sistema del club.</p>
+                <div class="receipt-badges-row">
+                  <span class="r-badge" id="receiptSocioId">Socio: #SC-2026-0000</span>
+                  <span class="r-badge" id="receiptWorkshop">Taller: Arte (Amarillo)</span>
+                  <span class="r-badge" id="receiptMethod">Método: Mercado Pago</span>
+                  <span class="r-badge" id="receiptAmount">Monto: $14.950,00</span>
+                </div>
+                
+                <div class="receipt-whatsapp-action">
+                  <a id="btnWhatsAppDirectSend" href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" class="btn-pill btn-whatsapp-direct">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413Z"/></svg>
+                    <span>Enviar Pase & Comprobante por WhatsApp al +5493757451302 ✦</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN PÚBLICA "TRABAJÁ CON NOSOTROS / VACANTES" (Sincronizada con Admin) -->
+    <section class="jobs-section" id="empleo">
+      <div class="content-wrapper">
+        
+        <div class="section-tag-row">
+          <span class="pill-category-mono">04 // TRABAJÁ CON NOSOTROS</span>
+          <div class="category-divider-line"></div>
+        </div>
+
+        <div class="jobs-header-row">
+          <div>
+            <h2 class="editorial-title-bold">
+              Sumate al <span class="lettering-glow">equipo del club.</span>
+            </h2>
+            <p class="section-lead-paragraph">
+              Buscamos personas entusiastas, amables y con vocación de servicio para mantener el club funcionando como un hogar creativo.
+            </p>
+          </div>
+          <div class="jobs-count-badge">
+            <span class="pulse-emerald"></span>
+            <span id="publicJobsCountText">1 búsqueda activa</span>
+          </div>
+        </div>
+
+        <!-- Grilla de Tarjetas de Empleo (Renderizadas dinámicamente desde LocalStorage) -->
+        <div class="jobs-cards-grid" id="publicJobsGrid">
+          <!-- Se cargan por JavaScript -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. FOOTER PÚBLICO -->
+    <footer class="site-footer">
+      <div class="footer-stars-separator">✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦</div>
+      
+      <div class="content-wrapper footer-grid-layout">
+        
+        <div class="footer-col brand-col">
+          <div class="footer-brand-wrap">
+            <span class="star-icon">✦</span>
+            <span class="brand-title">Starry Club</span>
+          </div>
+          <p class="footer-tagline">
+            “Donde las estrellas encuentran su lugar.”<br>
+            Club cultural y recreativo juvenil independiente.
+          </p>
+          <div class="footer-badge-seal">
+            <span>✦ ESPACIO DE RECREACIÓN JUVENIL ✦</span>
+          </div>
+        </div>
+
+        <div class="footer-col info-col">
+          <h4 class="footer-col-title">HORARIOS GENERALES</h4>
+          <ul class="footer-info-list">
+            <li><strong>Lunes a Jueves:</strong> 16:00 a 21:00 hs</li>
+            <li><strong>Viernes:</strong> 16:30 a 23:00 hs (Noche Acústica)</li>
+            <li><strong>Sábados:</strong> 16:00 a 01:00 hs (Feria & Eventos)</li>
+            <li class="closed-day"><strong>Domingos:</strong> Mantenimiento y descanso (Cerrado)</li>
+          </ul>
+        </div>
+
+        <div class="footer-col contact-col">
+          <h4 class="footer-col-title">UBICACIÓN & CONTACTO</h4>
+          <p class="contact-line">📍 Av. Tres Fronteras 489, Puerto Iguazú</p>
+          <p class="contact-line">📧 contacto@starryclub.art</p>
+          <p class="contact-line">
+            📱 WhatsApp: <a href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" style="color:var(--green-emerald); text-decoration:underline; font-weight:700;">+54 9 3757 45-1302</a>
+          </p>
+          <div class="footer-social-pills">
+            <a href="https://wa.me/5493757451302" target="_blank" rel="noopener noreferrer" class="social-pill whatsapp-pill">💬 WhatsApp Directo</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-pill">TikTok</a>
+            <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="social-pill">Spotify</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-strip">
+        <div class="content-wrapper bottom-flex">
+          <p>© 2026 STARRY CLUB. Diseñado bajo estética Pinterest nocturna.</p>
+          <div class="bottom-micro-pills">
+            <span class="micro-pill">ARTE LIBRE</span>
+            <span class="micro-pill">MÚSICA</span>
+            <span class="micro-pill">COMUNIDAD</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =========================================================================
+       MODAL 1: ACCESO ADMINISTRADOR (LOGIN CON CONTRASEÑA AUTOMÁTICA)
+       ========================================================================= -->
+  <div class="modal-backdrop-layer" id="adminLoginModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card-window modal-window-sm">
+      <button class="modal-close-round" id="closeAdminLoginBtn" aria-label="Cerrar modal">&times;</button>
+      
+      <div class="modal-round-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+      </div>
+
+      <div class="modal-header-text">
+        <span class="pill-category-mono">SEGURIDAD INTERNA</span>
+        <h3 class="modal-heading-syne">Acceso Administración</h3>
+        <p class="modal-desc-p">Ingresá la clave de administrador para acceder a la calculadora financiera y a la gestión de vacantes laborales.</p>
+      </div>
+
+      <form id="adminLoginForm" class="modal-clean-form">
+        <div class="form-pill-group">
+          <label for="adminPasswordInput">Contraseña de Administrador:</label>
+          <input type="password" id="adminPasswordInput" placeholder="Ingresá la clave..." required autocomplete="current-password">
+        </div>
+        <div class="error-pill-notice" id="loginErrorMessage" style="display:none;"></div>
+
+        <button type="submit" class="btn-pill btn-glow-primary btn-block">
+          Ingresar al Panel ✦
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 2: PANEL DE ADMINISTRACIÓN COMPLETO (100% FUNCIONAL CON LOCALSTORAGE)
+       ========================================================================= -->
+  <div class="modal-backdrop-layer modal-layer-admin" id="adminDashboardModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card-window modal-window-xl">
+      
+      <!-- Topbar del Panel Admin -->
+      <div class="admin-topbar">
+        <div class="admin-brand-wrap">
+          <span class="star-icon">✦</span>
+          <span class="brand-text">Starry Club</span>
+          <span class="admin-tag-pill">PANEL DE CONTROL</span>
+        </div>
+        <div class="admin-topbar-actions">
+          <button class="btn-pill btn-xs btn-outline-danger" id="btnLogoutAdmin">Cerrar Sesión</button>
+          <button class="modal-close-round" id="closeAdminDashboardBtn" aria-label="Cerrar panel">&times;</button>
+        </div>
+      </div>
+
+      <!-- Pestañas del Panel Admin -->
+      <div class="admin-tabs-selector" role="tablist">
+        <button class="admin-tab-pill active" id="tabBtnCalc" data-tab="tab-calculadora" role="tab" aria-selected="true">
+          <span>📊 1. Contabilidad & Calculadora de Membresías</span>
+        </button>
+        <button class="admin-tab-pill" id="tabBtnJobs" data-tab="tab-vacantes" role="tab" aria-selected="false">
+          <span>💼 2. Gestión de Puestos de Trabajo</span>
+        </button>
+        <button class="admin-tab-pill" id="tabBtnMembers" data-tab="tab-socios" role="tab" aria-selected="false">
+          <span>🪪 3. Registro de Socios & Pagos</span>
+        </button>
+      </div>
+
+      <!-- Pestaña 1: Calculadora de Costos y Membresías -->
+      <div class="admin-tab-panel active" id="tab-calculadora" role="tabpanel">
+        
+        <div class="panel-section-head">
+          <h3 class="panel-heading">Calculadora de Costos y Precio Sugerido Starry Pass</h3>
+          <p class="panel-lead">
+            Calculá el punto de equilibrio financiero del club y fijá la cuota de la membresía en base a los costos fijos, el costo variable por socio (materiales de talleres, agua saborizada, jugo y café de máquina) y el margen de ganancia proyectado. Cada cambio actualiza en tiempo real el precio público a pagar.
+          </p>
+        </div>
+
+        <div class="calc-grid-layout">
+          
+          <!-- Columna Inputs -->
+          <div class="calc-inputs-column">
+            <h4 class="calc-subheading">Parámetros Financieros</h4>
+
+            <!-- Costos Fijos con opción de ingresar total o desglose de múltiples ítems -->
+            <div class="form-pill-group">
+              <label for="calcFixedCosts">1. Costos Fijos Totales del Período ($):</label>
+              <input type="number" id="calcFixedCosts" placeholder="Ej: 350000 (Alquiler, servicios, sueldos fijos)" min="0" step="100" value="350000" required>
+              <small class="pill-hint">Podés ingresar el total directo o sumar múltiples ítems con el desglose abajo.</small>
+            </div>
+
+            <!-- Desglose de múltiples ítems de costos fijos -->
+            <div class="fixed-items-breakdown-card">
+              <div class="fixed-items-head-row">
+                <span class="sub-head-label">✦ Desglose de Ítems Fijos (Suma Automática):</span>
+                <button type="button" class="btn-pill btn-xxs btn-outline-celeste" id="btnAddFixedCostRow">+ Sumar Ítem</button>
+              </div>
+              <div class="fixed-cost-items-container" id="fixedCostItemsContainer">
+                <!-- Filas interactivas manejadas por JS que suman al total -->
+              </div>
+            </div>
+
+            <!-- Costo Variable por socio -->
+            <div class="form-pill-group">
+              <label for="calcVariableCostPerUnit">2. Costo Variable por Unidad / Socio ($):</label>
+              <input type="number" id="calcVariableCostPerUnit" placeholder="Ej: 4500 (Insumos de talleres, agua, jugo, café)" min="0" step="50" value="4500" required>
+              <small class="pill-hint">Materiales de pintura consumidos, agua saborizada, jugo, café de máquina y descartables.</small>
+            </div>
+
+            <!-- Cantidad de socios -->
+            <div class="form-pill-group">
+              <label for="calcEstimatedMembers">3. Cantidad Estimada de Socios / Unidades:</label>
+              <input type="number" id="calcEstimatedMembers" placeholder="Ej: 50" min="1" step="1" value="50" required>
+              <small class="pill-hint">Capacidad mensual proyectada del club.</small>
+            </div>
+
+            <!-- Margen de Ganancia -->
+            <div class="form-pill-group">
+              <label for="calcProfitMargin">4. Margen de Ganancia Deseado (%):</label>
+              <input type="number" id="calcProfitMargin" placeholder="Ej: 30" min="0" max="1000" step="1" value="30" required>
+              <small class="pill-hint">Rentabilidad proyectada sobre el costo unitario.</small>
+            </div>
+
+            <div class="calc-actions-row">
+              <button type="button" class="btn-pill btn-glow-primary" id="btnRunCalc">Calcular & Sincronizar ✦</button>
+              <button type="button" class="btn-pill btn-outline-celeste" id="btnSaveCalcHistory">Guardar en Historial</button>
+              <button type="button" class="btn-pill btn-outline-danger" id="btnClearCalcFields">Limpiar</button>
+            </div>
+          </div>
+
+          <!-- Columna Resultados Desglosados -->
+          <div class="calc-results-column">
+            <h4 class="calc-subheading">Desglose Financiero & Resultados</h4>
+
+            <div class="calc-metrics-stack">
+              <div class="metric-display-card">
+                <span class="label">Subtotal Costos Fijos:</span>
+                <strong class="value" id="displaySubtotalFijos">$350.000,00</strong>
+              </div>
+
+              <div class="metric-display-card">
+                <span class="label">Subtotal Costo Variable Total (Unitario × Cantidad):</span>
+                <strong class="value" id="displaySubtotalVariables">$225.000,00</strong>
+              </div>
+
+              <div class="metric-display-card highlight-border">
+                <span class="label">Costo Total Final (Fijos + Variables):</span>
+                <strong class="value text-pure" id="displayCostoTotal">$575.000,00</strong>
+              </div>
+
+              <div class="metric-display-card">
+                <span class="label">Costo Unitario de Equilibrio (por Socio):</span>
+                <strong class="value" id="displayCostoUnitarioEquilibrio">$11.500,00</strong>
+                <small class="hint">Monto mínimo por socio para cubrir costos sin perder dinero.</small>
+              </div>
+
+              <div class="metric-display-card suggested-price-glow">
+                <div class="corner-badge">PRECIO ESTIMADO EN VIVO</div>
+                <span class="label">Precio Estimado Membresía Starry Pass:</span>
+                <strong class="huge-price" id="displayPrecioSugerido">$14.950,00</strong>
+                <small class="margin-detail" id="displayMargenDetail">Sincronizado al instante con la sección pública de Starry Pass.</small>
+              </div>
+            </div>
+
+            <!-- Historial de Cálculos -->
+            <div class="history-records-card">
+              <div class="history-header">
+                <h5>Historial de Cálculos Guardados</h5>
+                <button class="btn-pill btn-xxs btn-outline-danger" id="btnDeleteHistory">Borrar Historial</button>
+              </div>
+              <div class="history-list-box" id="calcHistoryListBox">
+                <!-- Se llena por JS -->
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Pestaña 2: Gestión de Puestos de Trabajo -->
+      <div class="admin-tab-panel" id="tab-vacantes" role="tabpanel">
+        
+        <div class="panel-section-head">
+          <h3 class="panel-heading">Gestión de Vacantes Laborales (Sincronización en Tiempo Real)</h3>
+          <p class="panel-lead">
+            Creá o eliminá búsquedas laborales. Cada vacante guardada se refleja inmediatamente en la sección pública "Trabajá con Nosotros" y se almacena en localStorage.
+          </p>
+        </div>
+
+        <div class="jobs-management-layout">
+          
+          <div class="job-create-column">
+            <h4 class="calc-subheading">Crear Nueva Búsqueda</h4>
+            
+            <form id="newJobAdminForm" class="job-admin-form">
+              <div class="form-pill-group">
+                <label for="newJobTitle">Título del Puesto:</label>
+                <input type="text" id="newJobTitle" placeholder="Ej: Se busca personal de servicio" required>
+              </div>
+
+              <div class="form-pill-group">
+                <label for="newJobProfile">Perfil Requerido:</label>
+                <textarea id="newJobProfile" rows="3" placeholder="Ej: Secundario completo o por finalizar, proactividad, buena presencia." required></textarea>
+              </div>
+
+              <div class="form-pill-group">
+                <label for="newJobDuties">Cargo / Tareas:</label>
+                <textarea id="newJobDuties" rows="3" placeholder="Ej: Limpieza y servicio al cliente (atención en barra de bebidas sencillas y orden de talleres)." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-pill btn-glow-primary btn-block">
+                Publicar Vacante en la Web ✦
+              </button>
+            </form>
+          </div>
+
+          <div class="job-list-column">
+            <div class="active-jobs-head">
+              <h4 class="calc-subheading">Vacantes Activas en el Sitio (<span id="adminActiveJobsCount">1</span>)</h4>
+              <button type="button" class="btn-pill btn-xxs btn-outline-celeste" id="btnRestoreDefaultJob">Restaurar Búsqueda Inicial</button>
+            </div>
+            
+            <div class="admin-jobs-list-container" id="adminJobsListContainer">
+              <!-- Renderizado por JS -->
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Pestaña 3: Registro de Socios Starry Pass & Pagos -->
+      <div class="admin-tab-panel" id="tab-socios" role="tabpanel">
+        <div class="panel-section-head">
+          <div class="members-top-row">
+            <div>
+              <h3 class="panel-heading">Registro de Socios & Pagos Starry Pass (<span id="adminMembersTotal">0</span>)</h3>
+              <p class="panel-lead">Padrón de personas que han emitido y abonado su membresía digital a través de la web.</p>
+            </div>
+            <button class="btn-pill btn-xs btn-outline-danger" id="btnResetMembersRegistry">Vaciar Registro</button>
+          </div>
+        </div>
+
+        <div class="table-scroll-wrap">
+          <table class="styled-members-table">
+            <thead>
+              <tr>
+                <th>N° Socio</th>
+                <th>Nombre y Apellido</th>
+                <th>Correo Electrónico</th>
+                <th>Método de Pago</th>
+                <th>Monto Abonado</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+              </tr>
+            </thead>
+            <tbody id="adminMembersTableBody">
+              <!-- Renderizado por JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 3: POSTULACIÓN LABORAL RÁPIDA (PARA VISITANTES)
+       ========================================================================= -->
+  <div class="modal-backdrop-layer" id="applicantModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card-window modal-window-sm">
+      <button class="modal-close-round" id="closeApplicantModalBtn" aria-label="Cerrar modal">&times;</button>
+      
+      <div class="modal-round-icon">💼</div>
+
+      <div class="modal-header-text">
+        <span class="pill-category-mono">POSTULACIÓN ABIERTA</span>
+        <h3 class="modal-heading-syne" id="applicantModalJobTitle">Postularme al Puesto</h3>
+        <p class="modal-desc-p">Dejanos tu información de contacto y nos comunicaremos con vos para una entrevista.</p>
+      </div>
+
+      <form id="applicantForm" class="modal-clean-form">
+        <div class="form-pill-group">
+          <label for="applicantName">Tu Nombre y Apellido:</label>
+          <input type="text" id="applicantName" placeholder="Ej: Martín Gómez" required>
+        </div>
+
+        <div class="form-pill-group">
+          <label for="applicantPhone">Teléfono / WhatsApp:</label>
+          <input type="tel" id="applicantPhone" placeholder="Ej: 11 3922 8844" required>
+        </div>
+
+        <div class="form-pill-group">
+          <label for="applicantNotes">Mensaje o experiencia previa (opcional):</label>
+          <textarea id="applicantNotes" rows="3" placeholder="Contanos brevemente sobre vos..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-pill btn-glow-primary btn-block">
+          Enviar Postulación ✦
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST FLOTANTE DE NOTIFICACIONES -->
+  <div class="floating-toast-alert" id="floatingToast" role="alert" aria-live="polite">
+    <div class="toast-sparkle-icon">✦</div>
+    <div class="toast-content-wrap">
+      <strong id="toastAlertHeading">Aviso</strong>
+      <p id="toastAlertBody">Operación completada.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
